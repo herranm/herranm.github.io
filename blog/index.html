@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Miguel Herranz</title>
+<meta name="claude:search" content="Index of blog posts on a personal academic website about Spanish literature and press. Visitors browse post cards with a painting detail in a gilded frame, date, title and summary. Dark umber header, Bodoni type.">
+<meta name="description" content="Blog de Miguel Herranz: lecturas, archivos y apuntes sobre la España de los siglos XVIII y XIX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/estilo.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="../">Miguel Herranz</a>
+    <nav aria-label="Principal">
+      <a href="../#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a>
+      <a href="../#investigacion"><span lang="es">Investigación</span><span lang="en">Research</span></a>
+      <a href="../#en-curso"><span lang="es">En curso</span><span lang="en">Current work</span></a>
+      <a href="../#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+      <a href="../blog/">Blog</a>
+      <a href="../#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="langs" role="group" aria-label="Idioma / Language">
+      <button id="btn-es" data-set="es" aria-pressed="true">ES</button>
+      <button id="btn-en" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band ahead">
+  <div class="wrap" style="max-width:1240px">
+    <div class="orn" aria-hidden="true" style="color:var(--gold)">❦ ❦ ❦</div>
+    <h1>Blog</h1>
+    <p><span lang="es">Lecturas, archivos y apuntes sobre la España de los siglos XVIII y XIX.</span><span lang="en">Readings, archives and notes on eighteenth- and nineteenth-century Spain. Posts are written in Spanish.</span></p>
+  </div>
+</section>
+<section class="band list">
+  <div class="wrap"><div class="posts" id="posts"></div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Miguel Herranz</span>
+    <span aria-hidden="true">❦</span>
+  </div>
+</footer>
+
+<script src="../js/entradas.js"></script>
+<script>pintarEntradas(document.getElementById('posts'), '../', Infinity);</script>
+<script src="../js/idioma.js"></script>
+</body>
+</html>
