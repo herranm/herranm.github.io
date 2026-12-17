@@ -165,3 +165,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .frame figcaption a{color:#fff}
 .article .inset{max-width:440px;margin:.4em auto 1.8em}
 .article .inset figcaption{font-size:14px}
+.epi{margin:0 auto 2.2em;max-width:52ch;text-align:center;border:0;padding:0}
+.epi p{font-family:var(--head);font-style:italic;font-size:22px;line-height:1.4;margin:0 0 .5em}
+.epi cite{font-style:normal;font-size:15px;color:var(--mute)}
+.epi cite::before{content:"— "}

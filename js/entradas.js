@@ -7,6 +7,13 @@ window.ENTRADAS = [
     titulo: "El día que Cavia salvó el Museo del Prado",
     resumen: "En noviembre de 1891, mucho antes que Orson Welles, Mariano de Cavia incendió el Prado desde las páginas de <em>El Liberal</em>. Un fuego de mentira para evitar uno de verdad.",
     img: "img/blog/cavia-tarjeta.jpg"
+  },
+  {
+    url: "blog/larra-213-anos-despues/",
+    fecha: {es: "13 de febrero de 2022", en: "February 13, 2022"},
+    titulo: "Larra 213 años después",
+    resumen: "Tras el disparo, el silencio. Tres cementerios, un arcón en el Prado y 65 años hasta que España reconoció a Fígaro como un verdadero hombre ilustre del XIX.",
+    img: "img/blog/larra-tarjeta.jpg"
   }
 ];
 
