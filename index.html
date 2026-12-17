@@ -218,11 +218,12 @@
     <li><span class="yr">${c.y}</span> “${c.t}.” ${c.c}${c.p ? ', ' + c.p : ''}.</li>`).join('');
 
   document.getElementById('publist').innerHTML = pubs.map(g => `
-    <h3>${bi(g.h)}</h3><ul>${g.items.map(i => `<li>${i.t}${i.s ? ` <span class="status">${bi(i.s)}</span>` : ''}${i.links ? `<span class="plinks">${i.links.map(l => `<a href="${l.u}" target="_blank" rel="noopener">${l.t}</a>`).join('')}</span>` : ''}</li>`).join('')}</ul>`).join('');
+    <h3>${bi(g.h)}</h3><ul>${g.items.map(i => `<li>${i.t}${i.s ? ` <span class="status">${bi(i.s)}</span>` : ''}${i.links ? `<span class="plinks">${i.links.map(l => `<a href="${l.u}" target="_blank" rel="noopener" data-goatcounter-click="${l.u}" data-goatcounter-title="${l.t}">${l.t}</a>`).join('')}</span>` : ''}</li>`).join('')}</ul>`).join('');
 
   pintarEntradas(document.getElementById('posts'), '', 3);
 }
 </script>
 <script src="js/idioma.js"></script>
+<script data-goatcounter="https://miguelherranz.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
