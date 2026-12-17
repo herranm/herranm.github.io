@@ -6,7 +6,7 @@ window.ENTRADAS = [
     fecha: {es: "24 de abril de 2022", en: "April 24, 2022"},
     titulo: "El día que Cavia salvó el Museo del Prado",
     resumen: "En noviembre de 1891, mucho antes que Orson Welles, Mariano de Cavia incendió el Prado desde las páginas de <em>El Liberal</em>. Un fuego de mentira para evitar uno de verdad.",
-    img: "img/blog/cavia.jpg"
+    img: "img/blog/cavia-tarjeta.jpg"
   }
 ];
 

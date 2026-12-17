@@ -161,3 +161,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .note{max-width:68ch;margin:0 auto 1.5em;padding:12px 16px;border-left:2px solid var(--gold);background:var(--pale);font-style:italic}
 .list .posts{margin-top:0}
 
+.cover.doc .frame{max-width:440px;margin-inline:auto}
+.frame figcaption a{color:#fff}
+.article .inset{max-width:440px;margin:.4em auto 1.8em}
+.article .inset figcaption{font-size:14px}
