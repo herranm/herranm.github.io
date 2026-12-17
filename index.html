@@ -196,7 +196,7 @@
   const pubs = [
     {h:{es:"Artículos en revistas",en:"Journal articles"}, items:[
       {t:"“De superventas en su época a un perfecto desconocido: Rescatando del semi-olvido a Eduardo López Bago.” <em>Revista Letral</em>, núm. 32, 2023, pp. 78-98."},
-      {t:"“Brocardos, latines y latinajos: una aproximación a los porqués de la pervivencia del latín dentro del lenguaje jurídico español.” <em>Anuario Jurídico y Económico Escurialense</em>, núm. 55, 2022, pp. 205-22."}]},
+      {t:"“Brocardos, latines y latinajos: una aproximación a los porqués de la pervivencia del latín dentro del lenguaje jurídico español.” <em>Anuario Jurídico y Económico Escurialense</em>, núm. 55, 2022, pp. 205-22.", links:[{t:"PDF", u:"publicaciones/herranz-2022-brocardos-latines-latinajos.pdf"},{t:"Dialnet", u:"https://dialnet.unirioja.es/servlet/articulo?codigo=8244524"}]}]},
     {h:{es:"Capítulos de libro",en:"Book chapters"}, items:[
       {t:"“Divinas y ¿criminales? infidelidades. Adulterio, amancebamiento y castidad en <em>El cura</em>, de Eduardo López Bago.”", s:{es:"En prensa, 2027",en:"Forthcoming, 2027"}}]},
     {h:{es:"En evaluación",en:"Under review"}, items:[
@@ -217,7 +217,7 @@
     <li><span class="yr">${c.y}</span> “${c.t}.” ${c.c}${c.p ? ', ' + c.p : ''}.</li>`).join('');
 
   document.getElementById('publist').innerHTML = pubs.map(g => `
-    <h3>${bi(g.h)}</h3><ul>${g.items.map(i => `<li>${i.t}${i.s ? ` <span class="status">${bi(i.s)}</span>` : ''}</li>`).join('')}</ul>`).join('');
+    <h3>${bi(g.h)}</h3><ul>${g.items.map(i => `<li>${i.t}${i.s ? ` <span class="status">${bi(i.s)}</span>` : ''}${i.links ? `<span class="plinks">${i.links.map(l => `<a href="${l.u}" target="_blank" rel="noopener">${l.t}</a>`).join('')}</span>` : ''}</li>`).join('')}</ul>`).join('');
 
   pintarEntradas(document.getElementById('posts'), '', 3);
 }

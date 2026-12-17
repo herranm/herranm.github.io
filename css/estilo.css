@@ -169,3 +169,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .epi p{font-family:var(--head);font-style:italic;font-size:22px;line-height:1.4;margin:0 0 .5em}
 .epi cite{font-style:normal;font-size:15px;color:var(--mute)}
 .epi cite::before{content:"— "}
+.plinks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pubs .plinks a{margin-left:0}
+.plinks a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--verm);border-radius:20px;font-size:14px;text-decoration:none}
+.plinks a:hover{background:var(--verm);color:#fff}
