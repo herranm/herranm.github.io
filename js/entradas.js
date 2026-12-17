@@ -21,6 +21,13 @@ window.ENTRADAS = [
     titulo: "Humanidades",
     resumen: "¿Las Humanidades se han ido muriendo solas o las hemos matado entre todos? Sobre enseñar una lengua sin su literatura ni su cultura.",
     img: "img/blog/humanidades-tarjeta.jpg"
+  },
+  {
+    url: "blog/cabrera-infante-censor-franquista/",
+    fecha: {es: "31 de julio de 2018", en: "July 31, 2018"},
+    titulo: "Cabrera Infante, el censor franquista y la casualidad",
+    resumen: "Cómo la censura franquista acabó propiciando que <em>Tres tristes tigres</em> se publicara sin una sola alabanza al régimen que había condenado a su autor al exilio.",
+    img: "img/blog/cabrera-tarjeta.jpg"
   }
 ];
 
