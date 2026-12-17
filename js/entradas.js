@@ -14,6 +14,13 @@ window.ENTRADAS = [
     titulo: "Larra 213 años después",
     resumen: "Tras el disparo, el silencio. Tres cementerios, un arcón en el Prado y 65 años hasta que España reconoció a Fígaro como un verdadero hombre ilustre del XIX.",
     img: "img/blog/larra-tarjeta.jpg"
+  },
+  {
+    url: "blog/humanidades/",
+    fecha: {es: "3 de noviembre de 2021", en: "November 3, 2021"},
+    titulo: "Humanidades",
+    resumen: "¿Las Humanidades se han ido muriendo solas o las hemos matado entre todos? Sobre enseñar una lengua sin su literatura ni su cultura.",
+    img: "img/blog/humanidades-tarjeta.jpg"
   }
 ];
 
