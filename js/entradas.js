@@ -20,7 +20,7 @@ window.ENTRADAS = [
     fecha: {es: "3 de noviembre de 2021", en: "November 3, 2021"},
     titulo: "Humanidades",
     resumen: "¿Las Humanidades se han ido muriendo solas o las hemos matado entre todos? Sobre enseñar una lengua sin su literatura ni su cultura.",
-    img: "img/blog/humanidades-tarjeta.jpg"
+    img: "img/blog/goya-tarjeta.jpg"
   },
   {
     url: "blog/cabrera-infante-censor-franquista/",
