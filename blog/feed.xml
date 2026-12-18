@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Blog · Miguel Herranz</title>
+  <link>https://miguelherranz.me/blog/</link>
+  <atom:link href="https://miguelherranz.me/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Lecturas, archivos y apuntes sobre la España de los siglos XVIII y XIX.</description>
+  <language>es</language>
+  <image><url>https://miguelherranz.me/img/icono-192.png</url><title>Blog · Miguel Herranz</title><link>https://miguelherranz.me/blog/</link></image>
+  <item>
+    <title>El día que Cavia salvó el Museo del Prado</title>
+    <link>https://miguelherranz.me/blog/cavia-museo-del-prado/</link>
+    <guid isPermaLink="true">https://miguelherranz.me/blog/cavia-museo-del-prado/</guid>
+    <pubDate>Sun, 24 Apr 2022 12:00:00 +0000</pubDate>
+    <description><![CDATA[<p><img src="https://miguelherranz.me/img/blog/cavia-tarjeta.jpg" alt=""></p><p>En noviembre de 1891, mucho antes que Orson Welles, Mariano de Cavia incendió el Prado desde las páginas de <em>El Liberal</em>. Un fuego de mentira para evitar uno de verdad.</p>]]></description>
+  </item>
+  <item>
+    <title>Larra 213 años después</title>
+    <link>https://miguelherranz.me/blog/larra-213-anos-despues/</link>
+    <guid isPermaLink="true">https://miguelherranz.me/blog/larra-213-anos-despues/</guid>
+    <pubDate>Sun, 13 Feb 2022 12:00:00 +0000</pubDate>
+    <description><![CDATA[<p><img src="https://miguelherranz.me/img/blog/larra-tarjeta.jpg" alt=""></p><p>Tras el disparo, el silencio. Tres cementerios, un arcón en el Prado y 65 años hasta que España reconoció a Fígaro como un verdadero hombre ilustre del XIX.</p>]]></description>
+  </item>
+  <item>
+    <title>Humanidades</title>
+    <link>https://miguelherranz.me/blog/humanidades/</link>
+    <guid isPermaLink="true">https://miguelherranz.me/blog/humanidades/</guid>
+    <pubDate>Wed, 03 Nov 2021 12:00:00 +0000</pubDate>
+    <description><![CDATA[<p><img src="https://miguelherranz.me/img/blog/goya-tarjeta.jpg" alt=""></p><p>¿Las Humanidades se han ido muriendo solas o las hemos matado entre todos? Sobre enseñar una lengua sin su literatura ni su cultura.</p>]]></description>
+  </item>
+  <item>
+    <title>Cabrera Infante, el censor franquista y la casualidad</title>
+    <link>https://miguelherranz.me/blog/cabrera-infante-censor-franquista/</link>
+    <guid isPermaLink="true">https://miguelherranz.me/blog/cabrera-infante-censor-franquista/</guid>
+    <pubDate>Tue, 31 Jul 2018 12:00:00 +0000</pubDate>
+    <description><![CDATA[<p><img src="https://miguelherranz.me/img/blog/cafe-el-lucero-tarjeta.jpg" alt=""></p><p>Cómo la censura franquista acabó propiciando que <em>Tres tristes tigres</em> se publicara sin una sola alabanza al régimen que había condenado a su autor al exilio.</p>]]></description>
+  </item>
+</channel>
+</rss>

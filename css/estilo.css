@@ -199,3 +199,5 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .princ .rn{font-family:var(--head);font-size:28px;line-height:1;color:var(--gold);text-align:right}
 .princ h4{font-family:var(--head);font-size:21px;font-weight:600;margin:0 0 .35em;color:#fff}
 .princ p{font-size:16px;margin:0}
+.rss{margin-top:1em!important}.rss a,.nfl a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.nf{min-height:60vh}.nfl{display:flex;gap:28px;flex-wrap:wrap;margin-top:1.4em!important}

@@ -1,5 +1,6 @@
 // Entradas del blog, de la más reciente a la más antigua.
 // Para añadir una: crea su carpeta en blog/ y añade aquí un objeto al principio de la lista.
+// Añádela también a blog/feed.xml (RSS) y a sitemap.xml, y crea su imagen para compartir en img/og/.
 window.ENTRADAS = [
   {
     url: "blog/cavia-museo-del-prado/",
