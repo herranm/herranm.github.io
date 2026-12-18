@@ -175,3 +175,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .plinks a:hover{background:var(--verm);color:#fff}
 .ctx{font-style:italic;color:var(--mute);margin:0 0 1.4em}
 .cover.narrow .frame{max-width:640px;margin-inline:auto}
+/* teaching */
+.teach{background:var(--ultra);color:#fff}
+.teach h2,.teach .sub{color:#fff}
+.teach p{color:#ffffffd9}
+.tintro{max-width:760px;margin-bottom:2em}
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(20px,3vw,36px);margin:16px 0 48px}
+.course{border-top:2px solid var(--gold);padding-top:16px}
+.course .code{font-size:14px;color:var(--gold);margin:0 0 .4em}
+.course h4{font-family:var(--head);font-size:26px;font-weight:600;line-height:1.15;margin:0 0 .3em}
+.course .ctitle{font-style:italic;margin-bottom:.8em}
+.course p{font-size:16px}
+.sins{list-style:none;padding:0;margin:14px 0 0;border-top:1px solid #ffffff26}
+.sins li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid #ffffff26;font-size:15.5px}
+.sins b{font-family:var(--head);font-weight:600;color:var(--gold)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px)}
+.plain{list-style:none;padding:0;margin:0}
+.plain li{padding:9px 0;border-bottom:1px solid #ffffff26;font-size:16px;color:#ffffffd9}
+.lvl{font-size:13px;font-style:italic;color:var(--gold);margin-left:6px}
+.uni{font-family:var(--head);font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)!important;margin:10px 0 0}
