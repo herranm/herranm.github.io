@@ -206,3 +206,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .others .uni{margin-bottom:6px}
 .others .plain li{font-size:15px}
 .tgrid{max-width:760px}
+#cookies{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;width:min(720px,calc(100% - 24px));background:var(--ultra);color:#fff;border:1px solid var(--gold);box-shadow:0 10px 30px #0006;padding:16px 20px;display:flex;gap:16px 24px;align-items:center;flex-wrap:wrap;font-size:15px}
+#cookies p{margin:0;flex:1 1 320px;color:#ffffffdd}
+#cookies div{display:flex;gap:10px}
+#cookies button{font:inherit;font-size:14px;padding:8px 16px;border:1px solid var(--gold);background:transparent;color:#fff;cursor:pointer}
+#cookies button.ok{background:var(--gold);color:#241d18;font-weight:600}
+#cookies button:hover{filter:brightness(1.1)}
+footer a[data-cookies]{color:inherit;text-decoration:underline;text-underline-offset:3px}
