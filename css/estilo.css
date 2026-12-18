@@ -174,3 +174,4 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .plinks a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--verm);border-radius:20px;font-size:14px;text-decoration:none}
 .plinks a:hover{background:var(--verm);color:#fff}
 .ctx{font-style:italic;color:var(--mute);margin:0 0 1.4em}
+.cover.narrow .frame{max-width:640px;margin-inline:auto}

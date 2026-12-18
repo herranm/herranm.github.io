@@ -27,7 +27,7 @@ window.ENTRADAS = [
     fecha: {es: "31 de julio de 2018", en: "July 31, 2018"},
     titulo: "Cabrera Infante, el censor franquista y la casualidad",
     resumen: "Cómo la censura franquista acabó propiciando que <em>Tres tristes tigres</em> se publicara sin una sola alabanza al régimen que había condenado a su autor al exilio.",
-    img: "img/blog/cabrera-tarjeta.jpg"
+    img: "img/blog/cafe-el-lucero-tarjeta.jpg"
   }
 ];
 
