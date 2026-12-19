@@ -248,3 +248,10 @@ footer .flinks a{color:inherit;text-decoration:underline;text-underline-offset:3
 .pn a:hover .tt{text-decoration:underline}
 @media(max-width:560px){.pn{grid-template-columns:1fr}.pn a.next{text-align:left}}
 .postfoot .back a{color:var(--verm)}
+.contact dt{color:#ffffffdd}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--gold);color:#241d18;padding:10px 16px;font-weight:600;text-decoration:none}
+.skip:focus{top:12px}
+main:focus{outline:none}
+summary:focus-visible{outline:2px solid var(--verm);outline-offset:3px}
+body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visible,.hero a:focus-visible,.teach a:focus-visible,.contact a:focus-visible,footer a:focus-visible,#cookies a:focus-visible,#cookies button:focus-visible{outline-color:var(--gold)}
+.post h2{font-size:22px;line-height:1.2;margin:.25em 0 .35em}
