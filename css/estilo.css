@@ -298,3 +298,22 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
 @media(max-width:1180px){nav{overflow:visible;flex-wrap:wrap;gap:4px 16px}}
 @media(max-width:600px){nav{gap:2px 13px}nav a,.dd-btn{font-size:14.5px}.dd-r .dd-menu{left:auto;right:-14px}}
 @media print{.dd-menu{display:none!important}}
+
+/* menú móvil: botón con las iniciales */
+.mh-btn{display:none}
+@media(max-width:860px){
+  .has-mh .mh-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--gold);background:none;color:var(--gold);font:600 16px/1 var(--head);letter-spacing:.02em;cursor:pointer;padding:0;transition:background .15s,color .15s}
+  .has-mh .mh-btn[aria-expanded=true]{background:var(--gold);color:var(--ultra)}
+  .has-mh .mh-btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+  .has-mh header .wrap{flex-wrap:wrap;gap:10px 12px}
+  .has-mh .brand{font-size:21px}
+  .has-mh nav{display:none;order:3;width:100%;flex-direction:column;gap:0;padding:6px 0 14px;border-top:1px solid #ffffff22;max-height:calc(100vh - 72px);overflow-y:auto}
+  .has-mh nav[data-open]{display:flex}
+  .has-mh nav > a,.has-mh .dd-menu a{font-size:17px;padding:11px 2px;border-bottom:1px solid #ffffff12}
+  .has-mh .dd{position:static}
+  .has-mh .dd-btn{pointer-events:none;font:italic 14px/1 "Source Serif 4",serif;color:var(--gold);padding:16px 2px 6px}
+  .has-mh .dd-ar{display:none}
+  .has-mh .dd-menu{display:block!important;position:static;min-width:0;padding:0 0 0 14px;background:none;border:0;box-shadow:none}
+  .has-mh .dd-menu a:hover{background:none;text-decoration:underline}
+}
+@media print{.mh-btn{display:none!important}}

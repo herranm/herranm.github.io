@@ -38,3 +38,22 @@
   document.addEventListener('click', e => { if (!e.target.closest('.dd')) cerrar(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { const d = document.querySelector('.dd[data-open]'); cerrar(); d?.querySelector('.dd-btn').focus(); } });
 })();
+
+// Menú móvil: un botón con las iniciales abre y cierra el menú en pantallas estrechas.
+(() => {
+  const nav = document.querySelector('body > header nav'), langs = document.querySelector('body > header .langs');
+  if (!nav || !langs) return;
+  const btn = document.createElement('button');
+  btn.type = 'button'; btn.className = 'mh-btn'; btn.textContent = 'MH';
+  btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'menu-principal');
+  btn.setAttribute('aria-label', document.documentElement.lang === 'en' ? 'Menu' : 'Menú');
+  nav.id = 'menu-principal';
+  langs.after(btn);
+  document.documentElement.classList.add('has-mh');
+  const poner = abierto => { abierto ? nav.setAttribute('data-open', '') : nav.removeAttribute('data-open'); btn.setAttribute('aria-expanded', String(abierto)); };
+  btn.addEventListener('click', () => poner(!nav.hasAttribute('data-open')));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) poner(false); });
+  document.addEventListener('click', e => { if (!e.target.closest('body > header')) poner(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.hasAttribute('data-open')) { poner(false); btn.focus(); } });
+  matchMedia('(max-width: 860px)').addEventListener('change', () => poner(false));
+})();
