@@ -74,6 +74,7 @@
     "Prensa española del siglo XIX",
     "Largo siglo XIX",
     "Muerte y nación",
+    "Humanidades digitales",
     "Cine español",
     "Benito Pérez Galdós",
     "Mariano José de Larra",
@@ -177,8 +178,8 @@
       <h2><span lang="es">Sobre mí</span><span lang="en">About</span></h2>
       <p lang="es">Soy profesor asistente de español en el Departamento de World Languages and Literatures de Auburn University. Llegué a la literatura por un camino poco habitual: estudié Derecho en la Universidad Complutense y un máster en Derecho de la Empresa en la Universidad Pontificia Comillas, y ejercí brevemente la abogacía antes de dar un giro a mi carrera. Después cursé un máster en Lenguas Romances en The University of Alabama y me doctoré en Vanderbilt University en 2024.</p>
       <p lang="en">I am Assistant Professor of Spanish in the Department of World Languages and Literatures at Auburn University. I came to literature by an unusual path: I studied law at the Universidad Complutense and earned a master’s degree in Corporate Law at the Universidad Pontificia Comillas, and I briefly practiced as a lawyer before changing course. I then completed an M.A. in Romance Languages at The University of Alabama and earned my Ph.D. in Spanish at Vanderbilt University in 2024.</p>
-      <p lang="es">Investigo la literatura y la prensa españolas del largo siglo XIX, desde la crisis del Antiguo Régimen hasta los primeros años del siglo XX: cómo periódicos, novelas y columnas imaginaron la nación. También estudio el cine español. He escrito sobre Benito Pérez Galdós, Eduardo López Bago, Mariano José de Larra y Julio Camba, y mi formación jurídica me lleva a menudo al cruce entre derecho y literatura.</p>
-      <p lang="en">I study Spanish literature and press of the long nineteenth century, from the crisis of the Old Regime to the first years of the twentieth century: how newspapers, novels and columns imagined the nation. I also work on Spanish film. I have written on Benito Pérez Galdós, Eduardo López Bago, Mariano José de Larra and Julio Camba, and my legal training often leads me to the crossroads of law and literature.</p>
+      <p lang="es">Investigo la literatura y la prensa españolas del largo siglo XIX, desde la crisis del Antiguo Régimen hasta los primeros años del siglo XX: cómo periódicos, novelas y columnas imaginaron la nación. También estudio el cine español. He escrito sobre Benito Pérez Galdós, Eduardo López Bago, Mariano José de Larra y Julio Camba, y mi formación jurídica me lleva a menudo al cruce entre derecho y literatura. Trabajo también con herramientas de humanidades digitales: coordiné el grupo de análisis textual del Center for Digital Humanities de Vanderbilt, organicé su congreso de 2023 y colaboré en el proyecto sobre la Madre María de San José del Digital Humanities Center de The University of Alabama.</p>
+      <p lang="en">I study Spanish literature and press of the long nineteenth century, from the crisis of the Old Regime to the first years of the twentieth century: how newspapers, novels and columns imagined the nation. I also work on Spanish film. I have written on Benito Pérez Galdós, Eduardo López Bago, Mariano José de Larra and Julio Camba, and my legal training often leads me to the crossroads of law and literature. I also work with digital humanities tools: I coordinated the Text Analysis Working Group at Vanderbilt’s Center for Digital Humanities, organized its 2023 conference and collaborated on the Madre María de San José Project at The University of Alabama’s Digital Humanities Center.</p>
       <p lang="es">En Auburn imparto cursos de lengua, análisis cultural y cine hispánico, y seminarios de posgrado de teoría y crítica literaria. En Vanderbilt recibí el Miguel Enguídanos Award for Excellence in Research y el E. Inman Fox Award for Excellence in Teaching. Además, escribo un blog para compartir lecturas y hallazgos con un público más amplio.</p>
       <p lang="en">At Auburn I teach courses in language, cultural analysis and Hispanic film, as well as graduate seminars in literary theory and criticism. At Vanderbilt I received the Miguel Enguídanos Award for Excellence in Research and the E. Inman Fox Award for Excellence in Teaching. I also write a blog to share readings and finds with a wider audience.</p>
       <p class="cvlink"><a href="cv/miguel-herranz-cv.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-pdf" data-goatcounter-title="CV (PDF)"><span lang="es">Descargar CV (PDF)</span><span lang="en">Download CV (PDF)</span></a> <span class="upd"><span lang="es">Actualizado en diciembre de 2026</span><span lang="en">Updated December 2026</span></span></p>
@@ -240,8 +241,10 @@
       </div>
     </div>
     <div>
-      <h3 class="sub"><span lang="es">Próximos congresos</span><span lang="en">Upcoming conferences</span></h3>
-      <p class="empty"><span lang="es">Pronto anunciaré mis próximas participaciones.</span><span lang="en">Upcoming talks will be announced soon.</span></p>
+      <div id="proximos" hidden>
+        <h3 class="sub"><span lang="es">Próximos congresos</span><span lang="en">Upcoming conferences</span></h3>
+        <ol class="conf" id="nextconf"></ol>
+      </div>
       <h3 class="sub"><span lang="es">Congresos recientes</span><span lang="en">Recent conferences</span></h3>
       <ol class="conf" id="conf"></ol>
       <details class="all">
@@ -462,6 +465,9 @@
 {
   const M = {es:["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"], en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]};
   // All conference presentations, newest first. m = month (1-12).
+  // Próximos congresos: añade aquí las ponencias aceptadas con el mismo formato que en «talks»,
+  // por ejemplo {y:2027,m:3,t:"Título",c:"Congreso",p:"Ciudad"}. Si está vacío, el apartado no se muestra.
+  const upcoming = [];
   const talks = [
     {y:2026,m:10,t:"Caminos, minas y vatios. Ingeniería, progreso y nación en <em>Doña Perfecta</em>, <em>Marianela</em> y <em>Electra</em>, de Benito Pérez Galdós",c:"XIII Congreso Internacional Galdosiano",p:"Las Palmas de Gran Canaria"},
     {y:2026,m:4,t:"(Anti?)Extractivism, Philanthropy, and Charity in Benito Pérez Galdós’s <em>Marianela</em> (1878)",c:"KFLC: The Languages, Literatures, and Cultures Conference, University of Kentucky",p:"Lexington, KY"},
@@ -503,6 +509,13 @@
 
   document.getElementById('wip').innerHTML = wip.map(w => `<li><span class="kind">${bi(w.k)}</span>${w.t}</li>`).join('');
 
+  const talkLi = c => `
+    <li><div class="date"><b>${bi({es:M.es[c.m-1],en:M.en[c.m-1]})}</b><span>${c.y}</span></div>
+    <div><h3>${c.c}</h3><p>${c.p ? c.p + ' · ' : ''}<em>${c.t}</em></p></div></li>`;
+  if (upcoming.length) {
+    document.getElementById('nextconf').innerHTML = upcoming.map(talkLi).join('');
+    document.getElementById('proximos').hidden = false;
+  }
   document.getElementById('conf').innerHTML = talks.slice(0,4).map(c => `
     <li><div class="date"><b>${bi({es:M.es[c.m-1],en:M.en[c.m-1]})}</b><span>${c.y}</span></div>
     <div><h3>${c.c}</h3><p>${c.p ? c.p + ' · ' : ''}<em>${c.t}</em></p></div></li>`).join('');

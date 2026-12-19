@@ -260,3 +260,24 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
 .cvlink a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--verm);color:var(--verm);text-decoration:none;font-weight:600;font-size:15px}
 .cvlink a:hover,.cvlink a:focus-visible{background:var(--verm);color:var(--bg)}
 .cvlink .upd{font-size:14px;color:var(--mute);font-style:italic}
+
+/* Versión para imprimir: sin menú, botones ni aviso de cookies; tinta negra sobre papel blanco */
+@media print{
+  @page{margin:18mm 16mm}
+  html,body{background:#fff!important;color:#000!important;font-size:11pt}
+  header,.skip,#cookies,.langs,.share,.pn,.postfoot,footer .flinks,footer a[data-cookies],.cvlink,.plinks,.orn{display:none!important}
+  section,.band,.hero,.lines,.contact,.ahead,footer{background:#fff!important;color:#000!important;padding-block:10mm 4mm!important}
+  .hero *,.band *,.contact *,footer *{color:#000!important}
+  .hero .wrap{grid-template-columns:1fr 1fr!important}
+  a{color:#000!important;text-decoration:none}
+  .article a[href^="http"]::after,.contact a[href^="http"]::after,.contact a[href^="mailto"]::after{content:" (" attr(href) ")";font-size:.85em;word-break:break-all}
+  h1,h2,h3{break-after:avoid}
+  article,li,figure,.cover,.princ li,.courses article{break-inside:avoid}
+  img{max-width:100%!important;box-shadow:none!important;filter:none!important}
+  details>*:not(summary){display:block!important}
+  .cta{display:none!important}
+  section,.band,.hero{padding-block:6mm 2mm!important}
+  .about .wrap{grid-template-columns:42mm 1fr!important;gap:8mm!important}
+  .lines .grid3,.grid3{grid-template-columns:1fr 1fr!important;gap:6mm!important}
+  .hero h1{font-size:30pt!important}
+}

@@ -11,3 +11,13 @@
   try { saved = localStorage.getItem('lang'); } catch(e) {}
   setLang(saved === 'en' ? 'en' : 'es');
 }
+
+// Al imprimir, abre los desplegables (resúmenes, lista completa de ponencias) y luego los deja como estaban.
+(() => {
+  let abiertos = [];
+  addEventListener('beforeprint', () => {
+    abiertos = [...document.querySelectorAll('details:not([open])')];
+    abiertos.forEach(d => d.open = true);
+  });
+  addEventListener('afterprint', () => abiertos.forEach(d => d.open = false));
+})();
