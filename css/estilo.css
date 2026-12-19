@@ -328,3 +328,4 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
 .contact .semestre ul{margin:0;padding-left:18px;color:#ffffffdd}
 .contact .semestre li{margin:4px 0}
 @media print{.contact .office .btn{display:none}}
+.contact .office .horas{color:#fff;margin:-4px 0 16px;line-height:1.6}
