@@ -256,3 +256,7 @@ summary:focus-visible{outline:2px solid var(--verm);outline-offset:3px}
 body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visible,.hero a:focus-visible,.teach a:focus-visible,.contact a:focus-visible,footer a:focus-visible,#cookies a:focus-visible,#cookies button:focus-visible{outline-color:var(--gold)}
 .post h2{font-size:22px;line-height:1.2;margin:.25em 0 .35em}
 .lines .grid3{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.cvlink{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:1.4em}
+.cvlink a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--verm);color:var(--verm);text-decoration:none;font-weight:600;font-size:15px}
+.cvlink a:hover,.cvlink a:focus-visible{background:var(--verm);color:var(--bg)}
+.cvlink .upd{font-size:14px;color:var(--mute);font-style:italic}
