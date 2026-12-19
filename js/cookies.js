@@ -15,7 +15,7 @@
     if (document.getElementById('cookies')) return;
     const d = document.createElement('div');
     d.id = 'cookies'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Cookies');
-    d.innerHTML = `<p><span lang="es">Uso Google Analytics, que emplea cookies, para saber cuántas personas visitan esta web y desde dónde llegan. ¿Lo permites?</span><span lang="en">I use Google Analytics, which sets cookies, to learn how many people visit this site and where they come from. Do you allow it?</span></p>
+    d.innerHTML = `<p><span lang="es">Uso Google Analytics, que emplea cookies, para saber cuántas personas visitan esta web y desde dónde llegan. ¿Lo permites? <a href="/privacidad/">Más información</a></span><span lang="en">I use Google Analytics, which sets cookies, to learn how many people visit this site and where they come from. Do you allow it? <a href="/privacidad/">Learn more</a></span></p>
       <div><button data-c="no"><span lang="es">Rechazar</span><span lang="en">Decline</span></button><button data-c="si" class="ok"><span lang="es">Aceptar</span><span lang="en">Accept</span></button></div>`;
     d.addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;

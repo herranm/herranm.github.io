@@ -223,3 +223,9 @@ footer a[data-cookies]{color:inherit;text-decoration:underline;text-underline-of
 .ecard p{margin:0 0 6px;font-size:16px;flex:1}
 .ecard .go{font-size:15px;color:var(--verm);overflow-wrap:anywhere}
 .ecard .ep{font-style:italic;flex:0}
+#cookies p a{color:var(--gold)}
+footer .flinks a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.legal h2{font-size:clamp(24px,3vw,30px);font-weight:500;margin:1.6em 0 .5em}
+.legal > div > h2:first-child{margin-top:0}
+.legal code{font-size:.9em}
+.legal a{color:var(--verm)}
