@@ -317,18 +317,3 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
   .has-mh .dd-menu a:hover{background:none;text-decoration:underline}
 }
 @media print{.mh-btn{display:none!important}}
-
-/* este semestre (docencia) */
-.thead{display:grid;grid-template-columns:minmax(0,760px) minmax(260px,340px);gap:32px 56px;align-items:start;margin-bottom:2em}
-.thead .tintro{margin-bottom:0}
-.teach .ahora{padding:24px 26px;border:1px solid var(--gold);background:#ffffff0d}
-.teach .ahora h3{color:#fff;font-size:26px;margin:0 0 16px}
-.teach .ahora h4{font-family:var(--head);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:18px 0 8px}
-.teach .ahora h3+h4{margin-top:0}
-.teach .ahora ul{margin:0;padding-left:18px;color:#ffffffd9}
-.teach .ahora li{margin:4px 0}
-.teach .ahora p{margin:0 0 18px;line-height:1.6}
-.teach .ahora .btn.fill{color:var(--ultra)}
-@media(max-width:900px){.thead{grid-template-columns:1fr}}
-@media print{.teach .ahora .btn{display:none}}
-.nw{white-space:nowrap}
