@@ -222,3 +222,4 @@ footer a[data-cookies]{color:inherit;text-decoration:underline;text-underline-of
 .ecard h3{font-family:var(--head);font-weight:500;font-size:26px;margin:0}
 .ecard p{margin:0 0 6px;font-size:16px;flex:1}
 .ecard .go{font-size:15px;color:var(--verm);overflow-wrap:anywhere}
+.ecard .ep{font-style:italic;flex:0}
