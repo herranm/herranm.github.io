@@ -281,3 +281,20 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
   .lines .grid3,.grid3{grid-template-columns:1fr 1fr!important;gap:6mm!important}
   .hero h1{font-size:30pt!important}
 }
+
+/* menú desplegable */
+.dd{position:relative}
+.dd-btn{all:unset;cursor:pointer;color:#ffffffdd;font-size:15px;padding:8px 0;display:inline-flex;align-items:center;gap:5px}
+.dd-btn:hover,.dd[data-open] .dd-btn,.dd-act .dd-btn{color:#fff}
+.dd-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.dd-ar{font-size:11px;transition:transform .15s}
+.dd[data-open] .dd-ar{transform:rotate(180deg)}
+.dd-menu{display:none;position:absolute;top:100%;left:-14px;z-index:6;min-width:240px;padding:8px 0;background:var(--ultra);border:1px solid #ffffff2a;border-top:2px solid var(--gold);box-shadow:0 10px 24px #0005}
+.dd-r .dd-menu{min-width:190px}
+.dd[data-open] .dd-menu{display:block}
+.dd-menu a{display:block;padding:9px 16px;white-space:nowrap}
+.dd-menu a:hover,.dd-menu a:focus-visible{background:#ffffff14;text-decoration:none}
+.dd-menu a[aria-current]{color:var(--gold)}
+@media(max-width:1180px){nav{overflow:visible;flex-wrap:wrap;gap:4px 16px}}
+@media(max-width:600px){nav{gap:2px 13px}nav a,.dd-btn{font-size:14.5px}.dd-r .dd-menu{left:auto;right:-14px}}
+@media print{.dd-menu{display:none!important}}

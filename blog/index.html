@@ -50,12 +50,22 @@
     <a class="brand" href="../">Miguel Herranz</a>
     <nav aria-label="Principal">
       <a href="../#sobre-mi"><span lang="es">Sobre mí</span><span lang="en">About</span></a>
-      <a href="../#investigacion"><span lang="es">Investigación</span><span lang="en">Research</span></a>
-      <a href="../#en-curso"><span lang="es">En curso</span><span lang="en">Current work</span></a>
-      <a href="../#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+      <div class="dd">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-inv"><span lang="es">Investigación</span><span lang="en">Research</span><span class="dd-ar" aria-hidden="true">▾</span></button>
+        <div class="dd-menu" id="dd-inv">
+          <a href="../#investigacion"><span lang="es">Líneas de investigación</span><span lang="en">Research areas</span></a>
+          <a href="../#en-curso"><span lang="es">En curso</span><span lang="en">Current work</span></a>
+          <a href="../#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+        </div>
+      </div>
       <a href="../#docencia"><span lang="es">Docencia</span><span lang="en">Teaching</span></a>
-      <a href="../blog/">Blog</a>
-      <a href="../#otros-papeles"><span lang="es">Otros papeles</span><span lang="en">Elsewhere</span></a>
+      <div class="dd dd-r dd-act">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-esc"><span lang="es">Escritos</span><span lang="en">Writing</span><span class="dd-ar" aria-hidden="true">▾</span></button>
+        <div class="dd-menu" id="dd-esc">
+          <a href="../blog/" aria-current="page">Blog</a>
+          <a href="../#otros-papeles"><span lang="es">Otros papeles</span><span lang="en">Elsewhere</span></a>
+        </div>
+      </div>
       <a href="../#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
     </nav>
     <div class="langs" role="group" aria-label="Idioma / Language">
