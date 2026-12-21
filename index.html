@@ -481,7 +481,9 @@
   // All conference presentations, newest first. m = month (1-12).
   // Próximos congresos: añade aquí las ponencias aceptadas con el mismo formato que en «talks»,
   // por ejemplo {y:2027,m:3,t:"Título",c:"Congreso",p:"Ciudad"}. Si está vacío, el apartado no se muestra.
-  const upcoming = [];
+  const upcoming = [
+    {y:2027,m:2,t:"Newspapers on Screen: Press, Censorship, and Montage in <em>Raza</em> (1942) and <em>Espíritu de una raza</em> (1950)",c:"UALC: University of Alabama Languages Conference",p:"Tuscaloosa, AL"},
+  ];
   const talks = [
     {y:2026,m:10,t:"Caminos, minas y vatios. Ingeniería, progreso y nación en <em>Doña Perfecta</em>, <em>Marianela</em> y <em>Electra</em>, de Benito Pérez Galdós",c:"XIII Congreso Internacional Galdosiano",p:"Las Palmas de Gran Canaria"},
     {y:2026,m:4,t:"(Anti?)Extractivism, Philanthropy, and Charity in Benito Pérez Galdós’s <em>Marianela</em> (1878)",c:"KFLC: The Languages, Literatures, and Cultures Conference, University of Kentucky",p:"Lexington, KY"},
@@ -528,6 +530,13 @@
   const talkLi = c => `
     <li><div class="date"><b>${bi({es:M.es[c.m-1],en:M.en[c.m-1]})}</b><span>${c.y}</span></div>
     <div><h3>${c.c}</h3><p>${c.p ? c.p + ' · ' : ''}<em>${c.t}</em></p></div></li>`;
+  // Cuando pasa el mes de un congreso próximo, se traslada solo a la lista de recientes.
+  const hoy = new Date();
+  for (let i = upcoming.length - 1; i >= 0; i--) {
+    const u = upcoming[i];
+    if (hoy >= new Date(u.y, u.m, 1)) talks.unshift(upcoming.splice(i, 1)[0]);
+  }
+  talks.sort((a, b) => (b.y - a.y) || (b.m - a.m));
   if (upcoming.length) {
     document.getElementById('nextconf').innerHTML = upcoming.map(talkLi).join('');
     document.getElementById('proximos').hidden = false;
