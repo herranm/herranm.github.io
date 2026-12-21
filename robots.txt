@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+# Texto OCR página a página e índice de búsqueda de Columnas de la nación:
+# duplican el contenido de los PDF y no aportan nada en los resultados de Google.
+Disallow: /hemeroteca/textos/
+Disallow: /hemeroteca/datos/busqueda.json
 
 Sitemap: https://miguelherranz.me/sitemap.xml
