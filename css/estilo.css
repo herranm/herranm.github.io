@@ -402,3 +402,47 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
   .lines .indice article{grid-template-columns:34px 1fr;padding:13px 0 14px}
 }
 @media print{.lines .grid3.indice{grid-template-columns:1fr 1fr!important}}
+
+/* Investigación en curso: próximos congresos bajo los proyectos, más aire entre bloques */
+.now #proximos{margin-top:clamp(32px,4vw,48px)}
+.now .wrap>div:last-child>.sub:first-child{margin-top:clamp(6px,1.2vw,18px)}
+.now .sub{padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:18px}
+.now .conf li:first-child{padding-top:4px}
+@media(max-width:820px){.now .wrap{gap:44px}.now .wrap>div:last-child>.sub:first-child{margin-top:0}}
+
+/* Qué estoy investigando ahora: proyectos y próximos congresos */
+.now .prox-col{padding-top:clamp(0px,6vw,92px)}
+.now .prox-col #proximos{margin-top:0}
+.now .wrap:not(:has(#proximos:not([hidden]))){grid-template-columns:1fr}
+@media(max-width:820px){.now .prox-col{padding-top:0}}
+/* Actividad investigadora: publicaciones y congresos */
+.pubs .bloque{font-size:clamp(24px,2.4vw,30px);color:var(--ink)!important;margin:0 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+.pubs #congresos.bloque{margin-top:clamp(40px,5vw,64px);margin-bottom:18px}
+.pubs .conf li{padding:18px 0;font-size:inherit}
+.pubs .conf li:first-child{padding-top:4px}
+.pubs .conf li::before,.pubs .all li::before{content:none}
+.pubs .conf h3{color:var(--ink)!important;margin-top:0;font-size:19px}
+.pubs .all li{padding:8px 0}
+
+/* Títulos a lo ancho; Actividad investigadora en dos columnas */
+.now h2{grid-column:1/-1;font-size:clamp(34px,4.4vw,60px);white-space:nowrap}
+.now .wrap{row-gap:0}
+.now .wrap>div:first-child{display:contents}
+.now .prox-col{padding-top:0}
+.pubs .wrap{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:clamp(32px,5vw,72px)}
+.pubs .wrap>div:first-child{grid-column:1/-1}
+.pubs #congresos.bloque{margin-top:0}
+@media(max-width:820px){.now h2{white-space:normal}.pubs .wrap{grid-template-columns:1fr}.pubs #congresos.bloque{margin-top:40px}}
+.pubs .wrap{row-gap:clamp(18px,2.5vw,34px)}.pubs .wrap>div:first-child h2{margin-bottom:0}
+/* Título más contenido en «Qué estoy investigando ahora»; Congresos enmarcados */
+.now h2{font-size:clamp(30px,3.3vw,46px)}
+.pubs .wrap>div:last-child{background:var(--paper,#f8f6f1);border:1px solid #4a5a4a33;border-top:4px solid var(--verm);padding:clamp(20px,2.6vw,36px);align-self:start}
+:root[data-theme=dark] .pubs .wrap>div:last-child{background:#1f1b17}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pubs .wrap>div:last-child{background:#1f1b17}}
+.pubs #congresos.bloque{border-bottom-width:1px}
+@media(max-width:820px){.pubs #congresos.bloque{margin-top:0}.pubs .wrap>div:last-child{margin-top:28px}}
+/* Qué estoy investigando ahora: versión índice */
+#en-curso .project{background:none;color:var(--ink);padding:0;border-radius:0}
+#en-curso .wip{margin-top:0}
+#en-curso .wip li{border-top:0;border-bottom:1px solid var(--line);padding:16px 0;font-size:21px}
+#en-curso .kind{color:var(--verm)}

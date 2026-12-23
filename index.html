@@ -137,7 +137,7 @@
         <div class="dd-menu" id="dd-inv">
           <a href="#investigacion"><span lang="es">Líneas de investigación</span><span lang="en">Research areas</span></a>
           <a href="#en-curso"><span lang="es">En curso</span><span lang="en">Current work</span></a>
-          <a href="#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+          <a href="#publicaciones"><span lang="es">Actividad investigadora</span><span lang="en">Research activity</span></a>
           <a href="hemeroteca/"><span lang="es"><i>Columnas de la nación</i></span><span lang="en"><i>Columns of the Nation</i></span></a>
         </div>
       </div>
@@ -259,23 +259,17 @@
 <section class="band now" id="en-curso">
   <div class="wrap">
     <div>
-      <h2><span lang="es">Investigación en curso</span><span lang="en">Current research</span></h2>
+      <h2><span lang="es">Qué estoy investigando ahora</span><span lang="en">What I am working on now</span></h2>
       <div class="project">
-        <span class="tag"><span lang="es">En preparación</span><span lang="en">In preparation</span></span>
+        <h3 class="sub"><span lang="es">En preparación</span><span lang="en">In preparation</span></h3>
         <ul class="wip" id="wip"></ul>
       </div>
     </div>
-    <div>
-      <div id="proximos" hidden>
+    <div class="prox-col">
+    <div id="proximos" hidden>
         <h3 class="sub"><span lang="es">Próximos congresos</span><span lang="en">Upcoming conferences</span></h3>
         <ol class="conf" id="nextconf"></ol>
       </div>
-      <h3 class="sub"><span lang="es">Congresos recientes</span><span lang="en">Recent conferences</span></h3>
-      <ol class="conf" id="conf"></ol>
-      <details class="all">
-        <summary><span lang="es">Todas las ponencias</span><span lang="en">All presentations</span></summary>
-        <ul id="allconf"></ul>
-      </details>
     </div>
   </div>
 </section>
@@ -283,9 +277,20 @@
 <section class="band pubs" id="publicaciones">
   <div class="wrap">
     <div>
-      <h2><span lang="es">Publicaciones</span><span lang="en">Publications</span></h2>
+      <h2><span lang="es">Actividad investigadora</span><span lang="en">Research activity</span></h2>
     </div>
-    <div id="publist"></div>
+    <div>
+      <h3 class="bloque"><span lang="es">Publicaciones</span><span lang="en">Publications</span></h3>
+      <div id="publist"></div>
+    </div>
+    <div>
+      <h3 class="bloque" id="congresos"><span lang="es">Congresos</span><span lang="en">Conferences</span></h3>
+      <ol class="conf" id="conf"></ol>
+      <details class="all">
+        <summary><span lang="es">Todas las ponencias</span><span lang="en">All presentations</span></summary>
+        <ul id="allconf"></ul>
+      </details>
+    </div>
   </div>
 </section>
 
@@ -552,7 +557,7 @@
     document.getElementById('nextconf').innerHTML = upcoming.map(talkLi).join('');
     document.getElementById('proximos').hidden = false;
   }
-  document.getElementById('conf').innerHTML = talks.slice(0,4).map(c => `
+  document.getElementById('conf').innerHTML = talks.slice(0,3).map(c => `
     <li><div class="date"><b>${bi({es:M.es[c.m-1],en:M.en[c.m-1]})}</b><span>${c.y}</span></div>
     <div><h3>${c.c}</h3><p>${c.p ? c.p + ' · ' : ''}<em>${c.t}</em></p></div></li>`).join('');
 
