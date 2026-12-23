@@ -588,7 +588,7 @@
   document.getElementById('publist').innerHTML = pubs.map(g => `
     <h3>${bi(g.h)}</h3><ul>${g.items.map(i => `<li>${i.t}${i.s ? ` <span class="status">${bi(i.s)}</span>` : ''}${i.links ? `<span class="plinks">${i.links.map(l => `<a href="${l.u}" target="_blank" rel="noopener" data-goatcounter-click="${l.u}" data-goatcounter-title="${l.t}">${l.t}</a>`).join('')}</span>` : ''}${i.ab ? `<details class="abs"><summary>${bi({es:'Resumen',en:'Abstract'})}</summary><p lang="es">${i.ab.es}</p><p lang="en">${i.ab.en}</p></details>` : ''}</li>`).join('')}</ul>`).join('');
 
-  pintarEntradas(document.getElementById('posts'), '', 4);
+  pintarEntradas(document.getElementById('posts'), '', 3);
   {
     const MF = {es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'], en:['January','February','March','April','May','June','July','August','September','October','November','December']};
     const prox = upcoming[0], e = (window.ENTRADAS || [])[0];
