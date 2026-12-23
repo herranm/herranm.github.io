@@ -388,3 +388,17 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
   .camino li::before{left:0;top:5px;width:9px;height:9px}
 }
 @media print{.camino ol{grid-template-columns:repeat(3,1fr)}}
+
+/* Líneas de investigación como índice */
+.lines .grid3.indice{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,auto);grid-auto-flow:column;gap:0 clamp(32px,5vw,72px);margin-top:22px}
+.lines .indice article{display:grid;grid-template-columns:44px 1fr;column-gap:10px;border-top:1px solid #4a5a4a55;padding:16px 0 18px}
+.lines .indice article:nth-child(3),.lines .indice article:nth-child(6){border-bottom:1px solid #4a5a4a55}
+.lines .indice .num{grid-row:1/3;font-size:22px;line-height:1.25}
+.lines .indice h3{margin:0 0 4px;font-size:clamp(21px,1.9vw,25px);line-height:1.2}
+.lines .indice p{margin:0;font-size:16px;line-height:1.45}
+@media(max-width:760px){
+  .lines .grid3.indice{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}
+  .lines .indice article:nth-child(3){border-bottom:0}
+  .lines .indice article{grid-template-columns:34px 1fr;padding:13px 0 14px}
+}
+@media print{.lines .grid3.indice{grid-template-columns:1fr 1fr!important}}
