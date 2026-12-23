@@ -435,3 +435,10 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
 @media(max-width:820px){.tintro2{grid-template-columns:1fr}}
 @media print{.princ details>p,.cmas>*{display:block!important}.cmas summary,.otros>summary{display:none}}
 .course:has(.cmas[open]) .res{display:none}
+/* Portada: cuatro entradas en una fila */
+#blog .posts{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2vw,28px)}
+#blog .post .art{border-width:4px}
+#blog .post h3{font-size:clamp(18px,1.5vw,21px)}
+#blog .post p{font-size:15px}
+@media(max-width:1000px){#blog .posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#blog .posts{grid-template-columns:1fr}}
