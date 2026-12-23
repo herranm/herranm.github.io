@@ -355,7 +355,7 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
 @media print{.hero .frame{display:none}}
 
 /* Sobre mí: entradilla, ficha bajo la foto y línea de tiempo */
-.about .lead{font-size:1.16em;line-height:1.5;color:var(--ink)}
+.about .lead{font-size:inherit;line-height:inherit;color:inherit}
 .about .aside{display:grid;gap:22px;align-content:start}
 .ficha{margin:0;border-top:1px solid var(--gold);font-size:14.5px;line-height:1.4}
 .ficha div{display:grid;grid-template-columns:104px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid #b38b4559}
