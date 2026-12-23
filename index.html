@@ -167,17 +167,21 @@
       <p class="role"><span lang="es">Profesor asistente de español, Auburn University</span><span lang="en">Assistant Professor of Spanish, Auburn University</span></p>
       <p class="fields"><span lang="es">Literatura y prensa del largo siglo XIX, y cine español.</span><span lang="en">Literature and press of the long nineteenth century, and Spanish film.</span></p>
       <div class="cta">
-        <a class="btn fill" href="#en-curso"><span lang="es">Investigación en curso</span><span lang="en">Current research</span></a>
-        <a class="btn" href="#blog"><span lang="es">Leer el blog</span><span lang="en">Read the blog</span></a>
+        <a class="btn fill" href="cv/miguel-herranz-cv.pdf" target="_blank" rel="noopener" data-goatcounter-click="cv-portada"><span lang="es">Descargar CV</span><span lang="en">Download CV</span></a>
+        <a class="btn" href="#publicaciones"><span lang="es">Publicaciones</span><span lang="en">Publications</span></a>
+        <a class="btn" href="mailto:mah0255@auburn.edu"><span lang="es">Escribirme</span><span lang="en">Email me</span></a>
       </div>
+      <p class="perf"><a href="https://scholar.google.com/citations?user=Me9VUIUAAAAJ" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0001-5705-2520" target="_blank" rel="noopener">ORCID</a> · <a href="https://auburn.academia.edu/MiguelHerranz" target="_blank" rel="noopener">Academia.edu</a></p>
     </div>
 
     <figure class="frame">
-      <img src="img/esquivel.webp" width="1600" height="1071" alt="Antonio María Esquivel, Los poetas contemporáneos. Una lectura de Zorrilla en el estudio del pintor (1846): un grupo de escritores y artistas escucha una lectura en un estudio lleno de cuadros y esculturas.">
-      <figcaption>Antonio María Esquivel, <i>Los poetas contemporáneos. Una lectura de Zorrilla en el estudio del pintor</i>, 1846. Museo Nacional del Prado.</figcaption>
+      <img src="img/esquivel.webp" srcset="img/esquivel-800.webp 800w, img/esquivel-1200.webp 1200w, img/esquivel.webp 1600w" sizes="(max-width: 860px) 100vw, 60vw" fetchpriority="high" decoding="async" width="1600" height="1071" alt="Antonio María Esquivel, Los poetas contemporáneos. Una lectura de Zorrilla en el estudio del pintor (1846): un grupo de escritores y artistas escucha una lectura en un estudio lleno de cuadros y esculturas.">
+      <figcaption>Esquivel, <i>Los poetas contemporáneos</i>, 1846. Museo del Prado.</figcaption>
     </figure>
   </div>
 </section>
+
+<section class="ahora" aria-label="Ahora"><div class="wrap" id="ahora"></div></section>
 
 <section class="band about" id="sobre-mi">
   <div class="wrap">
@@ -552,6 +556,15 @@
     <h3>${bi(g.h)}</h3><ul>${g.items.map(i => `<li>${i.t}${i.s ? ` <span class="status">${bi(i.s)}</span>` : ''}${i.links ? `<span class="plinks">${i.links.map(l => `<a href="${l.u}" target="_blank" rel="noopener" data-goatcounter-click="${l.u}" data-goatcounter-title="${l.t}">${l.t}</a>`).join('')}</span>` : ''}${i.ab ? `<details class="abs"><summary>${bi({es:'Resumen',en:'Abstract'})}</summary><p lang="es">${i.ab.es}</p><p lang="en">${i.ab.en}</p></details>` : ''}</li>`).join('')}</ul>`).join('');
 
   pintarEntradas(document.getElementById('posts'), '', 3);
+  {
+    const MF = {es:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'], en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+    const prox = upcoming[0], e = (window.ENTRADAS || [])[0];
+    const items = [];
+    if (prox) items.push(`<a href="#en-curso"><small>${bi({es:'Próxima ponencia',en:'Next talk'})}</small><b>${prox.c.split(':')[0]} · ${bi({es:MF.es[prox.m-1]+' de '+prox.y,en:MF.en[prox.m-1]+' '+prox.y})}</b></a>`);
+    items.push(`<a href="hemeroteca/"><small>${bi({es:'Proyecto digital',en:'Digital project'})}</small><b><i>${bi({es:'Columnas de la nación',en:'Columns of the Nation'})}</i></b></a>`);
+    if (e) items.push(`<a href="${e.url}"><small>${bi({es:'Último del blog',en:'Latest on the blog'})}</small><b>${e.titulo}</b></a>`);
+    document.getElementById('ahora').innerHTML = items.join('');
+  }
 }
 </script>
 <script src="js/idioma.js"></script>

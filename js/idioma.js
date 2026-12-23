@@ -9,7 +9,9 @@
   document.querySelectorAll('.langs button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
   let saved = null;
   try { saved = localStorage.getItem('lang'); } catch(e) {}
-  setLang(saved === 'en' ? 'en' : 'es');
+  // Primera visita: el idioma del navegador decide (inglés si lo prefiere; si no, español).
+  if (saved !== 'es' && saved !== 'en') saved = (navigator.languages || [navigator.language || '']).find(l => /^(es|en)/i.test(l))?.slice(0, 2).toLowerCase() || 'es';
+  setLang(saved);
 }
 
 // Al imprimir, abre los desplegables (resúmenes, lista completa de ponencias) y luego los deja como estaban.

@@ -318,3 +318,38 @@ body>header a:focus-visible,body>header button:focus-visible,.ahead a:focus-visi
 }
 @media print{.mh-btn{display:none!important}}
 .conf em em{font-style:normal}
+
+/* portada: perfiles bajo los botones y franja «Ahora» */
+.hero .perf{margin:14px 0 0;font-size:15px;color:#ffffffb3}
+.hero .perf a{color:#fff;text-underline-offset:3px}
+.ahora{background:#1f231d;color:#fff;padding:0 max(5vw,16px);border-top:1px solid #b38b4566}
+.ahora .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ahora a{display:block;padding:18px 22px;color:#fff;text-decoration:none;border-left:1px solid #ffffff1f}
+.ahora a:first-child{border-left:0;padding-left:0}
+.ahora small{display:block;color:var(--gold);font-size:13.5px;margin-bottom:3px}
+.ahora b{font:500 18px/1.25 var(--head)}
+.ahora a:hover b{text-decoration:underline;text-underline-offset:3px}
+.ahora a:focus-visible{outline-color:var(--gold)}
+@media(max-width:760px){.ahora .wrap{grid-template-columns:1fr}.ahora a{border-left:0;border-top:1px solid #ffffff1f;padding:14px 0}.ahora a:first-child{border-top:0}}
+@media print{.ahora,.hero .perf{display:none}}
+
+/* portada: el cuadro de Esquivel como fondo, fundido con el texto */
+.hero{position:relative;overflow:hidden;background:#211c17;padding-top:0}
+.hero .wrap{position:static;grid-template-columns:minmax(0,1fr)}
+.hero .txt{position:relative;z-index:2;max-width:640px;padding:clamp(36px,5vw,64px) 0 clamp(40px,5.5vw,72px)}
+.hero .orn{margin-bottom:.4em}
+.hero h1{font-size:clamp(44px,6vw,76px)}
+.hero .frame{position:absolute;z-index:0;inset:0 0 0 40%;margin:0;padding:0;background:none;box-shadow:none}
+.hero .frame img{width:100%;height:100%;object-fit:cover;object-position:60% 70%;outline:0}
+.hero .frame::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#211c17 0,#211c17f0 18%,#211c17a6 48%,#211c174d 78%,#211c1733),linear-gradient(0deg,#211c17cc 0,#211c1700 22%)}
+.hero .frame figcaption{position:absolute;z-index:1;right:max(5vw,16px);bottom:12px;margin:0;padding:0;background:none;font-size:12.5px;color:#ffffffb3}
+.hero .frame figcaption a{color:#fff;text-underline-offset:3px}
+@media(max-width:1100px){.hero .frame{inset:0 0 0 30%}.hero .frame::after{background:linear-gradient(90deg,#211c17 0,#211c17f2 30%,#211c17b3 60%,#211c1766),linear-gradient(0deg,#211c17cc 0,#211c1700 22%)}}
+@media(max-width:860px){
+  .hero .txt{padding:28px 0 24px}
+  .hero .frame{position:relative;inset:auto;margin:0 calc(-1*max(5vw,16px))}
+  .hero .frame img{height:auto;aspect-ratio:16/9}
+  .hero .frame::after{background:linear-gradient(180deg,#211c17 0,#211c1700 30%)}
+  .hero .frame figcaption{position:static;padding:8px max(5vw,16px) 12px}
+}
+@media print{.hero .frame{display:none}}
